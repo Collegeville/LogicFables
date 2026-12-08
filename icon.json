@@ -1,0 +1,11 @@
+{
+  "color": "#6b2154",
+  "accent": "#fbbf24",
+  "out": "icons",
+  "alt": "LogicFables icon: a bold implication arrow, two cream bars leading to a gold arrowhead",
+  "symbol": [
+    { "rect": [0.14, 0.36, 0.46, 0.09], "fill": "paper" },
+    { "rect": [0.14, 0.55, 0.46, 0.09], "fill": "paper" },
+    { "poly": [[0.50, 0.20], [0.86, 0.50], [0.50, 0.80], [0.50, 0.66], [0.69, 0.50], [0.50, 0.34]], "fill": "accent" }
+  ]
+}
