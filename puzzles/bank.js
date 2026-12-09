@@ -2468,6 +2468,90 @@ window.LOGICFABLES_BANK = {
    "date": "2027-03-07",
    "serial": 88,
    "puzzleVersion": 2
+  },
+  {
+   "id": "lg-d-0089",
+   "template": "negate-all",
+   "concept": "logic",
+   "level": 1,
+   "title": "Not all",
+   "prompt": "What is the negation of \"All the servers are running\"?",
+   "choices": [
+    "Exactly one server is down",
+    "At least one server is down",
+    "All the servers are down",
+    "Some servers are running"
+   ],
+   "answer": 1,
+   "explanation": "\"All are running\" is false as soon as one server is down. Exactly one server is down: too narrow: more than one could be the exception. All the servers are down: too strong: one exception is enough. Some servers are running: that can be true at the same time as the original.",
+   "moral": "The opposite of \"all\" is \"not all\": at least one exception.",
+   "difficultyInputs": {
+    "level": 1,
+    "steps": 1,
+    "size": 0.3
+   },
+   "difficulty": 2.58,
+   "seed": "logicfables-v1:w0-0:0",
+   "capstone": false,
+   "date": "2027-03-22",
+   "serial": 89,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "lg-d-0090",
+   "template": "subsets",
+   "concept": "counting",
+   "level": 1,
+   "title": "In or out",
+   "prompt": "How many subsets does a set of 5 items have?",
+   "choices": [
+    "5",
+    "16",
+    "32",
+    "31"
+   ],
+   "answer": 2,
+   "explanation": "Each of the 5 items is in or out: 2⁵ = 32, counting none and all. 5: counted only single ones. 16: used 2⁴: one factor of 2 short. 31: forgot the choice with none of them.",
+   "moral": "n things, each in or out: 2ⁿ choices.",
+   "difficultyInputs": {
+    "level": 1,
+    "steps": 1,
+    "size": 0.7
+   },
+   "difficulty": 2.68,
+   "seed": "logicfables-v1:w0-1:0",
+   "capstone": false,
+   "date": "2027-03-23",
+   "serial": 90,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "lg-d-0091",
+   "template": "arith-general",
+   "concept": "sums",
+   "level": 2,
+   "title": "Evenly spaced",
+   "prompt": "What is 11 + 16 + 21 + … + 81? (Each term is 5 more than the one before.)",
+   "choices": [
+    "3,321",
+    "690",
+    "1,215",
+    "644"
+   ],
+   "answer": 1,
+   "explanation": "There are (81 − 11)/5 + 1 = 15 terms, averaging (11 + 81)/2, so the sum is 15 × (11 + 81)/2 = 690. 3,321: added every number from 1 to 81. 1,215: as if every term were as big as the last. 644: counted the 14 gaps, not the 15 terms.",
+   "moral": "An evenly spaced sum is the number of terms times the average of the ends.",
+   "difficultyInputs": {
+    "level": 2,
+    "steps": 2,
+    "size": 0.3
+   },
+   "difficulty": 5.08,
+   "seed": "logicfables-v1:w0-2:0",
+   "capstone": false,
+   "date": "2027-03-24",
+   "serial": 91,
+   "puzzleVersion": 1
   }
  ],
  "unlimited": [
