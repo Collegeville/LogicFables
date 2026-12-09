@@ -21,7 +21,7 @@ Every puzzle ends with a one-line moral. Players get two tries.
 
 ## Preview
 
-In GitHub Desktop, choose **Repository > Show in Finder** and double-click `index.html`. Add `?date=2026-12-21` to the end of the address to play another day; the bank covers 2026-12-21 through 2027-03-21. To read every puzzle with its answer and explanation, double-click `review.html` instead.
+In GitHub Desktop, choose **Repository > Show in Finder** and double-click `index.html`. Add `?date=2026-12-10` to the end of the address to play another day; the bank covers 2026-12-10 through 2027-03-07. To read every puzzle with its answer and explanation, double-click `review.html` instead.
 
 ## How the puzzles are made and checked
 
@@ -32,7 +32,7 @@ Nothing is typed as an answer: everything is computed, and computed twice.
 - **The builder.** `node tools/build-bank.js` (or ask Claude to) plans the weeks, sends every slot to the checker in one batch over stdin, and writes `puzzles/bank.js`. Python 3 is needed, with the standard library only.
 - **Weeks.** Each week takes two templates from each of levels 1, 2 and 3, spread over the concepts, and climbs from Monday to Saturday by difficulty; Sunday is a capstone that mixes several ideas. In the daily track a template returns only after four weeks, with new values, and no two puzzles anywhere in the bank are alike.
 - **Difficulty** is scored from the template's level, its reasoning steps and the size of its objects.
-- **The bank** has thirteen weeks of daily puzzles (91, from Monday 2026-12-21 through 2027-03-21) and 104 Unlimited puzzles: three from each template and one from each capstone, across every concept and three levels. `test/fixtures/bank-v1.json` pins the first edition: later editions append weeks and Unlimited puzzles and never change a published puzzle, its ID or its number.
+- **The bank** has thirteen weeks of daily puzzles, less the three days before launch (88, from Thursday 2026-12-10 through 2027-03-07) and 104 Unlimited puzzles: three from each template and one from each capstone, across every concept and three levels. `test/fixtures/bank-v1.json` pins the first edition: later editions append weeks and Unlimited puzzles and never change a published puzzle, its ID or its number.
 
 To add puzzles: add templates, append a new block of weeks and Unlimited slots after the last ones (as CodeFables' editions do), rebuild, and pin the old bank in a new fixture.
 

@@ -3,94 +3,10 @@ window.LOGICFABLES_BANK = {
  "game": "LogicFables",
  "seed": "logicfables-v1",
  "generator": "build-bank.js v1",
- "firstDay": "2026-12-21",
+ "firstDay": "2026-12-10",
  "daily": [
   {
    "id": "lg-d-0001",
-   "template": "negate-all",
-   "concept": "logic",
-   "level": 1,
-   "title": "Not all",
-   "prompt": "What is the negation of \"All the servers are running\"?",
-   "choices": [
-    "Exactly one server is down",
-    "At least one server is down",
-    "All the servers are down",
-    "Some servers are running"
-   ],
-   "answer": 1,
-   "explanation": "\"All are running\" is false as soon as one server is down. Exactly one server is down: too narrow: more than one could be the exception. All the servers are down: too strong: one exception is enough. Some servers are running: that can be true at the same time as the original.",
-   "moral": "The opposite of \"all\" is \"not all\": at least one exception.",
-   "difficultyInputs": {
-    "level": 1,
-    "steps": 1,
-    "size": 0.3
-   },
-   "difficulty": 2.58,
-   "seed": "logicfables-v1:w0-0:0",
-   "capstone": false,
-   "date": "2026-12-21",
-   "serial": 1,
-   "puzzleVersion": 1
-  },
-  {
-   "id": "lg-d-0002",
-   "template": "subsets",
-   "concept": "counting",
-   "level": 1,
-   "title": "In or out",
-   "prompt": "How many subsets does a set of 5 items have?",
-   "choices": [
-    "5",
-    "16",
-    "32",
-    "31"
-   ],
-   "answer": 2,
-   "explanation": "Each of the 5 items is in or out: 2⁵ = 32, counting none and all. 5: counted only single ones. 16: used 2⁴: one factor of 2 short. 31: forgot the choice with none of them.",
-   "moral": "n things, each in or out: 2ⁿ choices.",
-   "difficultyInputs": {
-    "level": 1,
-    "steps": 1,
-    "size": 0.7
-   },
-   "difficulty": 2.68,
-   "seed": "logicfables-v1:w0-1:0",
-   "capstone": false,
-   "date": "2026-12-22",
-   "serial": 2,
-   "puzzleVersion": 1
-  },
-  {
-   "id": "lg-d-0003",
-   "template": "arith-general",
-   "concept": "sums",
-   "level": 2,
-   "title": "Evenly spaced",
-   "prompt": "What is 11 + 16 + 21 + … + 81? (Each term is 5 more than the one before.)",
-   "choices": [
-    "3,321",
-    "690",
-    "1,215",
-    "644"
-   ],
-   "answer": 1,
-   "explanation": "There are (81 − 11)/5 + 1 = 15 terms, averaging (11 + 81)/2, so the sum is 15 × (11 + 81)/2 = 690. 3,321: added every number from 1 to 81. 1,215: as if every term were as big as the last. 644: counted the 14 gaps, not the 15 terms.",
-   "moral": "An evenly spaced sum is the number of terms times the average of the ends.",
-   "difficultyInputs": {
-    "level": 2,
-    "steps": 2,
-    "size": 0.3
-   },
-   "difficulty": 5.08,
-   "seed": "logicfables-v1:w0-2:0",
-   "capstone": false,
-   "date": "2026-12-23",
-   "serial": 3,
-   "puzzleVersion": 1
-  },
-  {
-   "id": "lg-d-0004",
    "template": "pigeon-k",
    "concept": "pigeonhole",
    "level": 2,
@@ -113,12 +29,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 5.15,
    "seed": "logicfables-v1:w0-3:0",
    "capstone": false,
-   "date": "2026-12-24",
-   "serial": 4,
-   "puzzleVersion": 1
+   "date": "2026-12-10",
+   "serial": 1,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0005",
+   "id": "lg-d-0002",
    "template": "induction-base",
    "concept": "induction",
    "level": 3,
@@ -141,12 +57,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 7.58,
    "seed": "logicfables-v1:w0-5:0",
    "capstone": false,
-   "date": "2026-12-25",
-   "serial": 5,
-   "puzzleVersion": 1
+   "date": "2026-12-11",
+   "serial": 2,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0006",
+   "id": "lg-d-0003",
    "template": "three-sets",
    "concept": "sets",
    "level": 3,
@@ -169,12 +85,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 7.62,
    "seed": "logicfables-v1:w0-4:0",
    "capstone": false,
-   "date": "2026-12-26",
-   "serial": 6,
-   "puzzleVersion": 1
+   "date": "2026-12-12",
+   "serial": 3,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0007",
+   "id": "lg-d-0004",
    "template": "cap-negate-implication",
    "concept": "mixed",
    "level": "capstone",
@@ -197,12 +113,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 10.07,
    "seed": "logicfables-v1:w0-cap:0",
    "capstone": true,
-   "date": "2026-12-27",
-   "serial": 7,
-   "puzzleVersion": 1
+   "date": "2026-12-13",
+   "serial": 4,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0008",
+   "id": "lg-d-0005",
    "template": "demorgan",
    "concept": "logic",
    "level": 1,
@@ -225,12 +141,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 2.58,
    "seed": "logicfables-v1:w1-0:0",
    "capstone": false,
-   "date": "2026-12-28",
-   "serial": 8,
-   "puzzleVersion": 1
+   "date": "2026-12-14",
+   "serial": 5,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0009",
+   "id": "lg-d-0006",
    "template": "product",
    "concept": "counting",
    "level": 1,
@@ -253,12 +169,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 2.62,
    "seed": "logicfables-v1:w1-1:0",
    "capstone": false,
-   "date": "2026-12-29",
-   "serial": 9,
-   "puzzleVersion": 1
+   "date": "2026-12-15",
+   "serial": 6,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0010",
+   "id": "lg-d-0007",
    "template": "neither",
    "concept": "sets",
    "level": 2,
@@ -281,12 +197,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 5.08,
    "seed": "logicfables-v1:w1-3:0",
    "capstone": false,
-   "date": "2026-12-30",
-   "serial": 10,
-   "puzzleVersion": 1
+   "date": "2026-12-16",
+   "serial": 7,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0011",
+   "id": "lg-d-0008",
    "template": "geometric",
    "concept": "sums",
    "level": 2,
@@ -309,12 +225,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 5.18,
    "seed": "logicfables-v1:w1-2:0",
    "capstone": false,
-   "date": "2026-12-31",
-   "serial": 11,
-   "puzzleVersion": 1
+   "date": "2026-12-17",
+   "serial": 8,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0012",
+   "id": "lg-d-0009",
    "template": "pigeon-socks",
    "concept": "pigeonhole",
    "level": 3,
@@ -337,12 +253,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 7.73,
    "seed": "logicfables-v1:w1-4:1",
    "capstone": false,
-   "date": "2027-01-01",
-   "serial": 12,
-   "puzzleVersion": 1
+   "date": "2026-12-18",
+   "serial": 9,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0013",
+   "id": "lg-d-0010",
    "template": "euler",
    "concept": "graphs",
    "level": 3,
@@ -365,12 +281,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 8.18,
    "seed": "logicfables-v1:w1-5:0",
    "capstone": false,
-   "date": "2027-01-02",
-   "serial": 13,
-   "puzzleVersion": 1
+   "date": "2026-12-19",
+   "serial": 10,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0014",
+   "id": "lg-d-0011",
    "template": "cap-negate-quantified",
    "concept": "mixed",
    "level": "capstone",
@@ -393,12 +309,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 10.12,
    "seed": "logicfables-v1:w1-cap:0",
    "capstone": true,
-   "date": "2027-01-03",
-   "serial": 14,
-   "puzzleVersion": 1
+   "date": "2026-12-20",
+   "serial": 11,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0015",
+   "id": "lg-d-0012",
    "template": "breaks",
    "concept": "logic",
    "level": 1,
@@ -421,12 +337,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 2.58,
    "seed": "logicfables-v1:w2-0:0",
    "capstone": false,
-   "date": "2027-01-04",
-   "serial": 15,
-   "puzzleVersion": 1
+   "date": "2026-12-21",
+   "serial": 12,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0016",
+   "id": "lg-d-0013",
    "template": "arrange",
    "concept": "counting",
    "level": 1,
@@ -449,12 +365,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 2.7,
    "seed": "logicfables-v1:w2-1:0",
    "capstone": false,
-   "date": "2027-01-05",
-   "serial": 16,
-   "puzzleVersion": 1
+   "date": "2026-12-22",
+   "serial": 13,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0017",
+   "id": "lg-d-0014",
    "template": "induction-step",
    "concept": "induction",
    "level": 2,
@@ -477,12 +393,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 5.08,
    "seed": "logicfables-v1:w2-3:0",
    "capstone": false,
-   "date": "2027-01-06",
-   "serial": 17,
-   "puzzleVersion": 1
+   "date": "2026-12-23",
+   "serial": 14,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0018",
+   "id": "lg-d-0015",
    "template": "set-ops",
    "concept": "sets",
    "level": 2,
@@ -505,12 +421,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 5.24,
    "seed": "logicfables-v1:w2-2:0",
    "capstone": false,
-   "date": "2027-01-07",
-   "serial": 18,
-   "puzzleVersion": 1
+   "date": "2026-12-24",
+   "serial": 15,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0019",
+   "id": "lg-d-0016",
    "template": "vacuous",
    "concept": "logic",
    "level": 3,
@@ -533,12 +449,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 7.08,
    "seed": "logicfables-v1:w2-5:0",
    "capstone": false,
-   "date": "2027-01-08",
-   "serial": 19,
-   "puzzleVersion": 1
+   "date": "2026-12-25",
+   "serial": 16,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0020",
+   "id": "lg-d-0017",
    "template": "sum-odd",
    "concept": "sums",
    "level": 3,
@@ -561,12 +477,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 7.58,
    "seed": "logicfables-v1:w2-4:0",
    "capstone": false,
-   "date": "2027-01-09",
-   "serial": 20,
-   "puzzleVersion": 1
+   "date": "2026-12-26",
+   "serial": 17,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0021",
+   "id": "lg-d-0018",
    "template": "cap-pigeon-sums",
    "concept": "mixed",
    "level": "capstone",
@@ -589,12 +505,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 10.27,
    "seed": "logicfables-v1:w2-cap:0",
    "capstone": true,
-   "date": "2027-01-10",
-   "serial": 21,
-   "puzzleVersion": 1
+   "date": "2026-12-27",
+   "serial": 18,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0022",
+   "id": "lg-d-0019",
    "template": "arith-sum",
    "concept": "sums",
    "level": 1,
@@ -617,12 +533,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 2.58,
    "seed": "logicfables-v1:w3-0:0",
    "capstone": false,
-   "date": "2027-01-11",
-   "serial": 22,
-   "puzzleVersion": 1
+   "date": "2026-12-28",
+   "serial": 19,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0023",
+   "id": "lg-d-0020",
    "template": "pigeon-basic",
    "concept": "pigeonhole",
    "level": 1,
@@ -645,12 +561,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 2.77,
    "seed": "logicfables-v1:w3-1:0",
    "capstone": false,
-   "date": "2027-01-12",
-   "serial": 23,
-   "puzzleVersion": 1
+   "date": "2026-12-29",
+   "serial": 20,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0024",
+   "id": "lg-d-0021",
    "template": "negate-some",
    "concept": "logic",
    "level": 2,
@@ -673,12 +589,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 5.08,
    "seed": "logicfables-v1:w3-2:0",
    "capstone": false,
-   "date": "2027-01-13",
-   "serial": 24,
-   "puzzleVersion": 1
+   "date": "2026-12-30",
+   "serial": 21,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0025",
+   "id": "lg-d-0022",
    "template": "choose",
    "concept": "counting",
    "level": 2,
@@ -701,12 +617,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 5.2,
    "seed": "logicfables-v1:w3-3:0",
    "capstone": false,
-   "date": "2027-01-14",
-   "serial": 25,
-   "puzzleVersion": 1
+   "date": "2026-12-31",
+   "serial": 22,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0026",
+   "id": "lg-d-0023",
    "template": "divisible",
    "concept": "sets",
    "level": 3,
@@ -729,12 +645,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 7.58,
    "seed": "logicfables-v1:w3-4:0",
    "capstone": false,
-   "date": "2027-01-15",
-   "serial": 26,
-   "puzzleVersion": 1
+   "date": "2027-01-01",
+   "serial": 23,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0027",
+   "id": "lg-d-0024",
    "template": "quantifier-order",
    "concept": "logic",
    "level": 3,
@@ -757,12 +673,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 7.62,
    "seed": "logicfables-v1:w3-5:0",
    "capstone": false,
-   "date": "2027-01-16",
-   "serial": 27,
-   "puzzleVersion": 1
+   "date": "2027-01-02",
+   "serial": 24,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0028",
+   "id": "lg-d-0025",
    "template": "cap-handshakes",
    "concept": "mixed",
    "level": "capstone",
@@ -785,12 +701,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 10.36,
    "seed": "logicfables-v1:w3-cap:0",
    "capstone": true,
-   "date": "2027-01-17",
-   "serial": 28,
-   "puzzleVersion": 1
+   "date": "2027-01-03",
+   "serial": 25,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0029",
+   "id": "lg-d-0026",
    "template": "union",
    "concept": "sets",
    "level": 1,
@@ -813,12 +729,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 2.58,
    "seed": "logicfables-v1:w4-0:0",
    "capstone": false,
-   "date": "2027-01-18",
-   "serial": 29,
-   "puzzleVersion": 1
+   "date": "2027-01-04",
+   "serial": 26,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0030",
+   "id": "lg-d-0027",
    "template": "handshake-edges",
    "concept": "graphs",
    "level": 1,
@@ -841,12 +757,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 2.8,
    "seed": "logicfables-v1:w4-1:0",
    "capstone": false,
-   "date": "2027-01-19",
-   "serial": 30,
-   "puzzleVersion": 1
+   "date": "2027-01-05",
+   "serial": 27,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0031",
+   "id": "lg-d-0028",
    "template": "contrapositive",
    "concept": "logic",
    "level": 2,
@@ -869,12 +785,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 5.08,
    "seed": "logicfables-v1:w4-2:0",
    "capstone": false,
-   "date": "2027-01-20",
-   "serial": 31,
-   "puzzleVersion": 1
+   "date": "2027-01-06",
+   "serial": 28,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0032",
+   "id": "lg-d-0029",
    "template": "syllogism",
    "concept": "logic",
    "level": 2,
@@ -897,12 +813,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 5.08,
    "seed": "logicfables-v1:w4-3:0",
    "capstone": false,
-   "date": "2027-01-21",
-   "serial": 32,
-   "puzzleVersion": 1
+   "date": "2027-01-07",
+   "serial": 29,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0033",
+   "id": "lg-d-0030",
    "template": "passwords",
    "concept": "counting",
    "level": 3,
@@ -925,12 +841,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 7.62,
    "seed": "logicfables-v1:w4-4:0",
    "capstone": false,
-   "date": "2027-01-22",
-   "serial": 33,
-   "puzzleVersion": 1
+   "date": "2027-01-08",
+   "serial": 30,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0034",
+   "id": "lg-d-0031",
    "template": "stars-bars",
    "concept": "counting",
    "level": 3,
@@ -953,12 +869,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 7.74,
    "seed": "logicfables-v1:w4-5:0",
    "capstone": false,
-   "date": "2027-01-23",
-   "serial": 34,
-   "puzzleVersion": 1
+   "date": "2027-01-09",
+   "serial": 31,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0035",
+   "id": "lg-d-0032",
    "template": "cap-strings",
    "concept": "mixed",
    "level": "capstone",
@@ -981,12 +897,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 10.15,
    "seed": "logicfables-v1:w4-cap:0",
    "capstone": true,
-   "date": "2027-01-24",
-   "serial": 35,
-   "puzzleVersion": 1
+   "date": "2027-01-10",
+   "serial": 32,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0036",
+   "id": "lg-d-0033",
    "template": "negate-all",
    "concept": "logic",
    "level": 1,
@@ -1009,12 +925,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 2.58,
    "seed": "logicfables-v1:w5-0:0",
    "capstone": false,
-   "date": "2027-01-25",
-   "serial": 36,
-   "puzzleVersion": 1
+   "date": "2027-01-11",
+   "serial": 33,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0037",
+   "id": "lg-d-0034",
    "template": "subsets",
    "concept": "counting",
    "level": 1,
@@ -1037,12 +953,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 2.73,
    "seed": "logicfables-v1:w5-1:0",
    "capstone": false,
-   "date": "2027-01-26",
-   "serial": 37,
-   "puzzleVersion": 1
+   "date": "2027-01-12",
+   "serial": 34,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0038",
+   "id": "lg-d-0035",
    "template": "arith-general",
    "concept": "sums",
    "level": 2,
@@ -1065,12 +981,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 5.08,
    "seed": "logicfables-v1:w5-3:0",
    "capstone": false,
-   "date": "2027-01-27",
-   "serial": 38,
-   "puzzleVersion": 1
+   "date": "2027-01-13",
+   "serial": 35,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0039",
+   "id": "lg-d-0036",
    "template": "handshake-odd",
    "concept": "graphs",
    "level": 2,
@@ -1093,12 +1009,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 5.18,
    "seed": "logicfables-v1:w5-2:0",
    "capstone": false,
-   "date": "2027-01-28",
-   "serial": 39,
-   "puzzleVersion": 1
+   "date": "2027-01-14",
+   "serial": 36,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0040",
+   "id": "lg-d-0037",
    "template": "induction-base",
    "concept": "induction",
    "level": 3,
@@ -1121,12 +1037,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 7.58,
    "seed": "logicfables-v1:w5-5:0",
    "capstone": false,
-   "date": "2027-01-29",
-   "serial": 40,
-   "puzzleVersion": 1
+   "date": "2027-01-15",
+   "serial": 37,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0041",
+   "id": "lg-d-0038",
    "template": "three-sets",
    "concept": "sets",
    "level": 3,
@@ -1149,12 +1065,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 7.62,
    "seed": "logicfables-v1:w5-4:0",
    "capstone": false,
-   "date": "2027-01-30",
-   "serial": 41,
-   "puzzleVersion": 1
+   "date": "2027-01-16",
+   "serial": 38,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0042",
+   "id": "lg-d-0039",
    "template": "cap-negate-implication",
    "concept": "mixed",
    "level": "capstone",
@@ -1177,12 +1093,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 10.07,
    "seed": "logicfables-v1:w5-cap:0",
    "capstone": true,
-   "date": "2027-01-31",
-   "serial": 42,
-   "puzzleVersion": 1
+   "date": "2027-01-17",
+   "serial": 39,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0043",
+   "id": "lg-d-0040",
    "template": "demorgan",
    "concept": "logic",
    "level": 1,
@@ -1205,12 +1121,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 2.58,
    "seed": "logicfables-v1:w6-0:0",
    "capstone": false,
-   "date": "2027-02-01",
-   "serial": 43,
-   "puzzleVersion": 1
+   "date": "2027-01-18",
+   "serial": 40,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0044",
+   "id": "lg-d-0041",
    "template": "product",
    "concept": "counting",
    "level": 1,
@@ -1233,12 +1149,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 2.62,
    "seed": "logicfables-v1:w6-1:0",
    "capstone": false,
-   "date": "2027-02-02",
-   "serial": 44,
-   "puzzleVersion": 1
+   "date": "2027-01-19",
+   "serial": 41,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0045",
+   "id": "lg-d-0042",
    "template": "degree-list",
    "concept": "graphs",
    "level": 2,
@@ -1261,12 +1177,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 5.2,
    "seed": "logicfables-v1:w6-2:0",
    "capstone": false,
-   "date": "2027-02-03",
-   "serial": 45,
-   "puzzleVersion": 1
+   "date": "2027-01-20",
+   "serial": 42,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0046",
+   "id": "lg-d-0043",
    "template": "pigeon-k",
    "concept": "pigeonhole",
    "level": 2,
@@ -1289,12 +1205,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 5.25,
    "seed": "logicfables-v1:w6-3:0",
    "capstone": false,
-   "date": "2027-02-04",
-   "serial": 46,
-   "puzzleVersion": 1
+   "date": "2027-01-21",
+   "serial": 43,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0047",
+   "id": "lg-d-0044",
    "template": "pigeon-socks",
    "concept": "pigeonhole",
    "level": 3,
@@ -1317,12 +1233,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 7.78,
    "seed": "logicfables-v1:w6-4:0",
    "capstone": false,
-   "date": "2027-02-05",
-   "serial": 47,
-   "puzzleVersion": 1
+   "date": "2027-01-22",
+   "serial": 44,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0048",
+   "id": "lg-d-0045",
    "template": "euler",
    "concept": "graphs",
    "level": 3,
@@ -1345,12 +1261,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 8.2,
    "seed": "logicfables-v1:w6-5:0",
    "capstone": false,
-   "date": "2027-02-06",
-   "serial": 48,
-   "puzzleVersion": 1
+   "date": "2027-01-23",
+   "serial": 45,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0049",
+   "id": "lg-d-0046",
    "template": "cap-negate-quantified",
    "concept": "mixed",
    "level": "capstone",
@@ -1373,12 +1289,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 10.12,
    "seed": "logicfables-v1:w6-cap:0",
    "capstone": true,
-   "date": "2027-02-07",
-   "serial": 49,
-   "puzzleVersion": 1
+   "date": "2027-01-24",
+   "serial": 46,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0050",
+   "id": "lg-d-0047",
    "template": "breaks",
    "concept": "logic",
    "level": 1,
@@ -1401,12 +1317,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 2.58,
    "seed": "logicfables-v1:w7-0:0",
    "capstone": false,
-   "date": "2027-02-08",
-   "serial": 50,
-   "puzzleVersion": 1
+   "date": "2027-01-25",
+   "serial": 47,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0051",
+   "id": "lg-d-0048",
    "template": "arrange",
    "concept": "counting",
    "level": 1,
@@ -1429,12 +1345,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 2.68,
    "seed": "logicfables-v1:w7-1:0",
    "capstone": false,
-   "date": "2027-02-09",
-   "serial": 51,
-   "puzzleVersion": 1
+   "date": "2027-01-26",
+   "serial": 48,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0052",
+   "id": "lg-d-0049",
    "template": "tree-edges",
    "concept": "graphs",
    "level": 2,
@@ -1457,12 +1373,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 5.15,
    "seed": "logicfables-v1:w7-2:0",
    "capstone": false,
-   "date": "2027-02-10",
-   "serial": 52,
-   "puzzleVersion": 1
+   "date": "2027-01-27",
+   "serial": 49,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0053",
+   "id": "lg-d-0050",
    "template": "geometric",
    "concept": "sums",
    "level": 2,
@@ -1485,12 +1401,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 5.23,
    "seed": "logicfables-v1:w7-3:1",
    "capstone": false,
-   "date": "2027-02-11",
-   "serial": 53,
-   "puzzleVersion": 1
+   "date": "2027-01-28",
+   "serial": 50,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0054",
+   "id": "lg-d-0051",
    "template": "vacuous",
    "concept": "logic",
    "level": 3,
@@ -1513,12 +1429,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 7.08,
    "seed": "logicfables-v1:w7-4:0",
    "capstone": false,
-   "date": "2027-02-12",
-   "serial": 54,
-   "puzzleVersion": 1
+   "date": "2027-01-29",
+   "serial": 51,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0055",
+   "id": "lg-d-0052",
    "template": "sum-odd",
    "concept": "sums",
    "level": 3,
@@ -1541,12 +1457,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 7.58,
    "seed": "logicfables-v1:w7-5:0",
    "capstone": false,
-   "date": "2027-02-13",
-   "serial": 55,
-   "puzzleVersion": 1
+   "date": "2027-01-30",
+   "serial": 52,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0056",
+   "id": "lg-d-0053",
    "template": "cap-pigeon-sums",
    "concept": "mixed",
    "level": "capstone",
@@ -1569,12 +1485,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 10.23,
    "seed": "logicfables-v1:w7-cap:0",
    "capstone": true,
-   "date": "2027-02-14",
-   "serial": 56,
-   "puzzleVersion": 1
+   "date": "2027-01-31",
+   "serial": 53,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0057",
+   "id": "lg-d-0054",
    "template": "arith-sum",
    "concept": "sums",
    "level": 1,
@@ -1597,12 +1513,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 2.58,
    "seed": "logicfables-v1:w8-0:0",
    "capstone": false,
-   "date": "2027-02-15",
-   "serial": 57,
-   "puzzleVersion": 1
+   "date": "2027-02-01",
+   "serial": 54,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0058",
+   "id": "lg-d-0055",
    "template": "pigeon-basic",
    "concept": "pigeonhole",
    "level": 1,
@@ -1625,12 +1541,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 2.71,
    "seed": "logicfables-v1:w8-1:0",
    "capstone": false,
-   "date": "2027-02-16",
-   "serial": 58,
-   "puzzleVersion": 1
+   "date": "2027-02-02",
+   "serial": 55,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0059",
+   "id": "lg-d-0056",
    "template": "neither",
    "concept": "sets",
    "level": 2,
@@ -1653,12 +1569,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 5.08,
    "seed": "logicfables-v1:w8-2:0",
    "capstone": false,
-   "date": "2027-02-17",
-   "serial": 59,
-   "puzzleVersion": 1
+   "date": "2027-02-03",
+   "serial": 56,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0060",
+   "id": "lg-d-0057",
    "template": "induction-step",
    "concept": "induction",
    "level": 2,
@@ -1681,12 +1597,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 5.08,
    "seed": "logicfables-v1:w8-3:0",
    "capstone": false,
-   "date": "2027-02-18",
-   "serial": 60,
-   "puzzleVersion": 1
+   "date": "2027-02-04",
+   "serial": 57,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0061",
+   "id": "lg-d-0058",
    "template": "divisible",
    "concept": "sets",
    "level": 3,
@@ -1709,12 +1625,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 7.58,
    "seed": "logicfables-v1:w8-5:0",
    "capstone": false,
-   "date": "2027-02-19",
-   "serial": 61,
-   "puzzleVersion": 1
+   "date": "2027-02-05",
+   "serial": 58,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0062",
+   "id": "lg-d-0059",
    "template": "quantifier-order",
    "concept": "logic",
    "level": 3,
@@ -1737,12 +1653,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 7.62,
    "seed": "logicfables-v1:w8-4:0",
    "capstone": false,
-   "date": "2027-02-20",
-   "serial": 62,
-   "puzzleVersion": 1
+   "date": "2027-02-06",
+   "serial": 59,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0063",
+   "id": "lg-d-0060",
    "template": "cap-handshakes",
    "concept": "mixed",
    "level": "capstone",
@@ -1765,12 +1681,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 10.4,
    "seed": "logicfables-v1:w8-cap:0",
    "capstone": true,
-   "date": "2027-02-21",
-   "serial": 63,
-   "puzzleVersion": 1
+   "date": "2027-02-07",
+   "serial": 60,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0064",
+   "id": "lg-d-0061",
    "template": "union",
    "concept": "sets",
    "level": 1,
@@ -1793,12 +1709,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 2.58,
    "seed": "logicfables-v1:w9-0:0",
    "capstone": false,
-   "date": "2027-02-22",
-   "serial": 64,
-   "puzzleVersion": 1
+   "date": "2027-02-08",
+   "serial": 61,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0065",
+   "id": "lg-d-0062",
    "template": "handshake-edges",
    "concept": "graphs",
    "level": 1,
@@ -1821,12 +1737,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 2.82,
    "seed": "logicfables-v1:w9-1:0",
    "capstone": false,
-   "date": "2027-02-23",
-   "serial": 65,
-   "puzzleVersion": 1
+   "date": "2027-02-09",
+   "serial": 62,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0066",
+   "id": "lg-d-0063",
    "template": "negate-some",
    "concept": "logic",
    "level": 2,
@@ -1849,12 +1765,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 5.08,
    "seed": "logicfables-v1:w9-2:0",
    "capstone": false,
-   "date": "2027-02-24",
-   "serial": 66,
-   "puzzleVersion": 1
+   "date": "2027-02-10",
+   "serial": 63,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0067",
+   "id": "lg-d-0064",
    "template": "choose",
    "concept": "counting",
    "level": 2,
@@ -1877,12 +1793,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 5.18,
    "seed": "logicfables-v1:w9-3:0",
    "capstone": false,
-   "date": "2027-02-25",
-   "serial": 67,
-   "puzzleVersion": 1
+   "date": "2027-02-11",
+   "serial": 64,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0068",
+   "id": "lg-d-0065",
    "template": "passwords",
    "concept": "counting",
    "level": 3,
@@ -1905,12 +1821,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 7.62,
    "seed": "logicfables-v1:w9-4:1",
    "capstone": false,
-   "date": "2027-02-26",
-   "serial": 68,
-   "puzzleVersion": 1
+   "date": "2027-02-12",
+   "serial": 65,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0069",
+   "id": "lg-d-0066",
    "template": "stars-bars",
    "concept": "counting",
    "level": 3,
@@ -1933,12 +1849,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 7.7,
    "seed": "logicfables-v1:w9-5:1",
    "capstone": false,
-   "date": "2027-02-27",
-   "serial": 69,
-   "puzzleVersion": 1
+   "date": "2027-02-13",
+   "serial": 66,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0070",
+   "id": "lg-d-0067",
    "template": "cap-strings",
    "concept": "mixed",
    "level": "capstone",
@@ -1961,12 +1877,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 10.12,
    "seed": "logicfables-v1:w9-cap:1",
    "capstone": true,
-   "date": "2027-02-28",
-   "serial": 70,
-   "puzzleVersion": 1
+   "date": "2027-02-14",
+   "serial": 67,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0071",
+   "id": "lg-d-0068",
    "template": "negate-all",
    "concept": "logic",
    "level": 1,
@@ -1989,12 +1905,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 2.58,
    "seed": "logicfables-v1:w10-0:0",
    "capstone": false,
-   "date": "2027-03-01",
-   "serial": 71,
-   "puzzleVersion": 1
+   "date": "2027-02-15",
+   "serial": 68,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0072",
+   "id": "lg-d-0069",
    "template": "subsets",
    "concept": "counting",
    "level": 1,
@@ -2017,12 +1933,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 2.71,
    "seed": "logicfables-v1:w10-1:0",
    "capstone": false,
-   "date": "2027-03-02",
-   "serial": 72,
-   "puzzleVersion": 1
+   "date": "2027-02-16",
+   "serial": 69,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0073",
+   "id": "lg-d-0070",
    "template": "arith-general",
    "concept": "sums",
    "level": 2,
@@ -2045,12 +1961,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 5.08,
    "seed": "logicfables-v1:w10-3:0",
    "capstone": false,
-   "date": "2027-03-03",
-   "serial": 73,
-   "puzzleVersion": 1
+   "date": "2027-02-17",
+   "serial": 70,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0074",
+   "id": "lg-d-0071",
    "template": "set-ops",
    "concept": "sets",
    "level": 2,
@@ -2073,12 +1989,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 5.24,
    "seed": "logicfables-v1:w10-2:0",
    "capstone": false,
-   "date": "2027-03-04",
-   "serial": 74,
-   "puzzleVersion": 1
+   "date": "2027-02-18",
+   "serial": 71,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0075",
+   "id": "lg-d-0072",
    "template": "induction-base",
    "concept": "induction",
    "level": 3,
@@ -2101,12 +2017,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 7.58,
    "seed": "logicfables-v1:w10-4:0",
    "capstone": false,
-   "date": "2027-03-05",
-   "serial": 75,
-   "puzzleVersion": 1
+   "date": "2027-02-19",
+   "serial": 72,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0076",
+   "id": "lg-d-0073",
    "template": "three-sets",
    "concept": "sets",
    "level": 3,
@@ -2129,12 +2045,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 7.62,
    "seed": "logicfables-v1:w10-5:0",
    "capstone": false,
-   "date": "2027-03-06",
-   "serial": 76,
-   "puzzleVersion": 1
+   "date": "2027-02-20",
+   "serial": 73,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0077",
+   "id": "lg-d-0074",
    "template": "cap-negate-implication",
    "concept": "mixed",
    "level": "capstone",
@@ -2157,12 +2073,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 10.07,
    "seed": "logicfables-v1:w10-cap:1",
    "capstone": true,
-   "date": "2027-03-07",
-   "serial": 77,
-   "puzzleVersion": 1
+   "date": "2027-02-21",
+   "serial": 74,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0078",
+   "id": "lg-d-0075",
    "template": "demorgan",
    "concept": "logic",
    "level": 1,
@@ -2185,12 +2101,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 2.58,
    "seed": "logicfables-v1:w11-0:0",
    "capstone": false,
-   "date": "2027-03-08",
-   "serial": 78,
-   "puzzleVersion": 1
+   "date": "2027-02-22",
+   "serial": 75,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0079",
+   "id": "lg-d-0076",
    "template": "product",
    "concept": "counting",
    "level": 1,
@@ -2213,12 +2129,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 2.62,
    "seed": "logicfables-v1:w11-1:0",
    "capstone": false,
-   "date": "2027-03-09",
-   "serial": 79,
-   "puzzleVersion": 1
+   "date": "2027-02-23",
+   "serial": 76,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0080",
+   "id": "lg-d-0077",
    "template": "pigeon-k",
    "concept": "pigeonhole",
    "level": 2,
@@ -2241,12 +2157,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 5.15,
    "seed": "logicfables-v1:w11-3:0",
    "capstone": false,
-   "date": "2027-03-10",
-   "serial": 80,
-   "puzzleVersion": 1
+   "date": "2027-02-24",
+   "serial": 77,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0081",
+   "id": "lg-d-0078",
    "template": "handshake-odd",
    "concept": "graphs",
    "level": 2,
@@ -2269,12 +2185,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 5.2,
    "seed": "logicfables-v1:w11-2:0",
    "capstone": false,
-   "date": "2027-03-11",
-   "serial": 81,
-   "puzzleVersion": 1
+   "date": "2027-02-25",
+   "serial": 78,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0082",
+   "id": "lg-d-0079",
    "template": "pigeon-socks",
    "concept": "pigeonhole",
    "level": 3,
@@ -2297,12 +2213,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 7.7,
    "seed": "logicfables-v1:w11-4:0",
    "capstone": false,
-   "date": "2027-03-12",
-   "serial": 82,
-   "puzzleVersion": 1
+   "date": "2027-02-26",
+   "serial": 79,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0083",
+   "id": "lg-d-0080",
    "template": "euler",
    "concept": "graphs",
    "level": 3,
@@ -2325,12 +2241,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 8.18,
    "seed": "logicfables-v1:w11-5:0",
    "capstone": false,
-   "date": "2027-03-13",
-   "serial": 83,
-   "puzzleVersion": 1
+   "date": "2027-02-27",
+   "serial": 80,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0084",
+   "id": "lg-d-0081",
    "template": "cap-negate-quantified",
    "concept": "mixed",
    "level": "capstone",
@@ -2353,12 +2269,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 10.12,
    "seed": "logicfables-v1:w11-cap:1",
    "capstone": true,
-   "date": "2027-03-14",
-   "serial": 84,
-   "puzzleVersion": 1
+   "date": "2027-02-28",
+   "serial": 81,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0085",
+   "id": "lg-d-0082",
    "template": "breaks",
    "concept": "logic",
    "level": 1,
@@ -2381,12 +2297,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 2.58,
    "seed": "logicfables-v1:w12-0:1",
    "capstone": false,
-   "date": "2027-03-15",
-   "serial": 85,
-   "puzzleVersion": 1
+   "date": "2027-03-01",
+   "serial": 82,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0086",
+   "id": "lg-d-0083",
    "template": "arrange",
    "concept": "counting",
    "level": 1,
@@ -2409,12 +2325,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 2.65,
    "seed": "logicfables-v1:w12-1:0",
    "capstone": false,
-   "date": "2027-03-16",
-   "serial": 86,
-   "puzzleVersion": 1
+   "date": "2027-03-02",
+   "serial": 83,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0087",
+   "id": "lg-d-0084",
    "template": "degree-list",
    "concept": "graphs",
    "level": 2,
@@ -2437,12 +2353,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 5.23,
    "seed": "logicfables-v1:w12-2:0",
    "capstone": false,
-   "date": "2027-03-17",
-   "serial": 87,
-   "puzzleVersion": 1
+   "date": "2027-03-03",
+   "serial": 84,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0088",
+   "id": "lg-d-0085",
    "template": "geometric",
    "concept": "sums",
    "level": 2,
@@ -2465,12 +2381,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 5.25,
    "seed": "logicfables-v1:w12-3:0",
    "capstone": false,
-   "date": "2027-03-18",
-   "serial": 88,
-   "puzzleVersion": 1
+   "date": "2027-03-04",
+   "serial": 85,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0089",
+   "id": "lg-d-0086",
    "template": "vacuous",
    "concept": "logic",
    "level": 3,
@@ -2493,12 +2409,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 7.08,
    "seed": "logicfables-v1:w12-4:0",
    "capstone": false,
-   "date": "2027-03-19",
-   "serial": 89,
-   "puzzleVersion": 1
+   "date": "2027-03-05",
+   "serial": 86,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0090",
+   "id": "lg-d-0087",
    "template": "sum-odd",
    "concept": "sums",
    "level": 3,
@@ -2521,12 +2437,12 @@ window.LOGICFABLES_BANK = {
    "difficulty": 7.58,
    "seed": "logicfables-v1:w12-5:1",
    "capstone": false,
-   "date": "2027-03-20",
-   "serial": 90,
-   "puzzleVersion": 1
+   "date": "2027-03-06",
+   "serial": 87,
+   "puzzleVersion": 2
   },
   {
-   "id": "lg-d-0091",
+   "id": "lg-d-0088",
    "template": "cap-pigeon-sums",
    "concept": "mixed",
    "level": "capstone",
@@ -2549,9 +2465,9 @@ window.LOGICFABLES_BANK = {
    "difficulty": 10.29,
    "seed": "logicfables-v1:w12-cap:0",
    "capstone": true,
-   "date": "2027-03-21",
-   "serial": 91,
-   "puzzleVersion": 1
+   "date": "2027-03-07",
+   "serial": 88,
+   "puzzleVersion": 2
   }
  ],
  "unlimited": [
